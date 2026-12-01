@@ -9,7 +9,7 @@ weight: 3
 
 Remessa ao STF (Zonas Eleitorais e Tribunais Regionais) 
 
-Em caso de declínio de competência ao Supremo Tribunal Federal (STF), tanto a Zona Eleitoral quanto o Tribunal Regional Eleitoral (TRE) deverão realizar diretamente a remessa dos autos por meio do sistema STF Tribunais, mediante prévia adesão e cadastro no sistema.
+Em caso de declínio de competência ao Supremo Tribunal Federal (STF), tanto a Zona Eleitoral quanto o Tribunal Regional Eleitoral (TRE) deverão realizar diretamente a remessa dos autos, por meio do sistema STF Tribunais, mediante prévia adesão e cadastro no sistema.
 
 O STF Tribunais é uma versão do Peticionamento Eletrônico destinada aos tribunais, às turmas recursais e aos demais órgãos jurisdicionais, permitindo o envio de processos e recursos, bem como operações de reenvio e baixa.
 
