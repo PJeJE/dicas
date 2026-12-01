@@ -7,7 +7,7 @@ weight: 3
 + [Remessa ao STF](/docs/manual_remessa_ao_stf.pdf) (TSE)
   
 
-Remessa para o STF (Zonas Eleitorais e Tribunais Regionais) 
+Remessa ao STF (Zonas Eleitorais e Tribunais Regionais) 
 
 Em caso de declínio de competência ao Supremo Tribunal Federal (STF), tanto a Zona Eleitoral quanto o Tribunal Regional Eleitoral (TRE) deverão realizar diretamente a remessa dos autos por meio do sistema STF Tribunais, mediante prévia adesão e cadastro no sistema.
 
