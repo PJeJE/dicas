@@ -23,21 +23,26 @@ Para isso, serão necessários os seguintes passos:
 
 Regras:
 
-- Os documentos apresentados são todos os documentos em que o usuário tem permissão de visualização;
+- Os documentos apresentados são todos os documentos aos quais o usuário tem permissão de visualização;
 - O servidor pode marcar selecionando documentos específicos ou todos os documentos do processo;
-- É possível pesquisar documentos pelo ID, por período de juntada (dia inicial + dia final), por pessoa responsável pela juntada, pelo nome do documento e pelo tipo do documento;
-- Uma vez selecionados os documentos o sistema deve voltar para a tela inicial para seleção de outro processo se for o caso;
+- É possível pesquisar documentos pelo identificador, por período de juntada (dia inicial + dia final), por pessoa responsável pela juntada, pelo nome do documento e pelo tipo do documento;
 - Quando for finalizado o processo de traslado com sucesso, o sistema deverá lançar o movimento **Ato ordinatório praticado - id: 11383** no processo que recebeu os documentos
-- Os documentos do processo originário deverão ser mantidos intactos;
+- Os documentos do processo originário são mantidos intactos;
 - Aos arquivos trasladados, o sistema atribuirá novos números identificadores dos documentos, embora os arquivos apontem para o mesmo conteúdo;
-- Na lista de documentos, os arquivos trasladados mantém as mesmas informações dos arquivos originais: **Número**, **Origem**, **Juntado por**, **Documento**, **Tipo**, **Anexos**, **Certidão**. Apenas a informação **Juntado em** é alterado, caso o servidor responsável pelo traslado tenha assim sinalizado. Caso o documento trasladado seja do tipo **Petição inicial**, o tipo também é alterado.
+- Na lista de documentos, os arquivos trasladados mantém as mesmas informações dos arquivos originais: **Número**, **Origem**, **Juntado por**, **Documento**, **Tipo**, **Anexos**, **Certidão**. Apenas a informação **Juntado em** é alterado, caso o servidor responsável pelo traslado tenha assim sinalizado. Caso o documento trasladado seja do tipo **Petição inicial**, o tipo de documento é alterado para **Petição (Outras)**, código **209**.
 
 
-A movimentação será dada pelo parâmetro de sistema **pje:movimento:idTrasladoDeDocumentos**
- 
-A opção **Atualizar data de juntada?** está disponível apenas se houver o parâmetro **pje:fluxo:trasladoDocumentos:permiteAtualizarDataJuntada** com o valor true
+{{% notice info %}}
+A movimentação registrada no processo de destino após o traslado será dada pelo parâmetro de sistema **pje:movimento:idTrasladoDeDocumentos**
+{{% /notice %}}
 
+{{% notice info %}} 
+A opção **Atualizar data de juntada?** está disponível apenas se houver o parâmetro **pje:fluxo:trasladoDocumentos:permiteAtualizarDataJuntada** com o valor **true**. Caso não esteja disponível ou o usuário opte por não atualizar a data de juntada, o sistema traslada os documentos mantendo a mesma data de juntada dos originais.
+{{% /notice %}}
+
+{{% notice info %}} 
 Caso tenha sido selecionado para o traslado um tipo de documento **Petição inicial**, o sistema deverá alterar o tipo deste documento para o tipo dado pelo parâmetro de sistema **pje:documento:traslado:idPeticaoInicialTrasladada**
+{{% /notice %}}
 
 
 
