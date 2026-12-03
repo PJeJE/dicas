@@ -30,7 +30,7 @@ Regras:
 - Ao finalizar, o sistema retorna para a tela inicial para seleção de outro processo, se for o caso;
 - Os documentos do processo originário são mantidos intactos;
 - Aos arquivos trasladados, o sistema atribuirá novos números identificadores dos documentos, embora os arquivos apontem para o mesmo conteúdo;
-- Na lista de documentos, os arquivos trasladados mantém as mesmas informações dos arquivos originais: **Número**, **Origem**, **Juntado por**, **Documento**, **Tipo**, **Anexos**, **Certidão**. Apenas a informação **Juntado em** é alterada, caso o servidor responsável pelo traslado tenha assim sinalizado. Caso o documento trasladado seja do tipo **Petição inicial**, o tipo de documento é alterado para **Petição (Outras)**, código **209**.
+- Na lista de documentos, os arquivos trasladados mantêm as mesmas informações dos arquivos originais: **Número**, **Origem**, **Juntado por**, **Documento**, **Tipo**, **Anexos**, **Certidão**. Apenas a informação **Juntado em** é alterada, caso o servidor responsável pelo traslado tenha assim sinalizado. Caso o documento trasladado seja do tipo **Petição inicial**, o tipo de documento é alterado para **Petição (Outras)**, código **209**.
 
 
 {{% notice info %}}
