@@ -7,7 +7,7 @@ weight: 9
 
 O procedimento de traslado permite ao usuário copiar e reaproveitar peças entre processos distintos dentro do sistema, garantindo a integridade dos autos de origem e a celeridade no trâmite processual.
 
-Na Justiça Eleitoral, a tarefa Trasladar documentos permite que documentos já importados para alguns processos possam, a critério do usuário, ser aproveitados em outros processos.
+Na Justiça Eleitoral, a tarefa **Trasladar documentos** permite que documentos já importados para alguns processos possam, a critério do usuário, ser aproveitados em outros processos.
 
 Exemplos de necessidades a serem contempladas com essa tarefa:
 1. Necessidade de transferir as peças de um processo para outro em razão de erro do peticionante. O Advogado, por exemplo, ingressa com uma petição de um processo noutro em que a petição não tem pertinência.
