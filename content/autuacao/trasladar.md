@@ -25,7 +25,7 @@ Regras:
 
 - Os documentos apresentados são todos os documentos aos quais o usuário tem permissão de visualização;
 - O servidor pode marcar selecionando documentos específicos ou todos os documentos do processo;
-- É possível pesquisar documentos pelo identificador, por período de juntada (dia inicial + dia final), por pessoa responsável pela juntada, pelo nome do documento e pelo tipo do documento;
+- É possível pesquisar documentos pelo identificador, por período de juntada (dia inicial + dia final), pelo nome do documento e pelo tipo do documento;
 - Quando for finalizado o processo de traslado com sucesso, o sistema deverá lançar o movimento **Ato ordinatório praticado - id: 11383** no processo que recebeu os documentos
 - Os documentos do processo originário são mantidos intactos;
 - Aos arquivos trasladados, o sistema atribuirá novos números identificadores dos documentos, embora os arquivos apontem para o mesmo conteúdo;
