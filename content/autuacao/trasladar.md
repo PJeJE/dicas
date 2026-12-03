@@ -1,6 +1,6 @@
 ---
 title: "
-Trasladas documentos"
+Trasladar documentos"
 date: 2026-12-02T17:46:43-03:00
 weight: 9
 ---
