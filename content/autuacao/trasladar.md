@@ -5,9 +5,9 @@ date: 2026-12-02T17:46:43-03:00
 weight: 9
 ---
 
-O processo de trasladação  permite ao servidor copiar peças de outros processos. É um procedimento assegurado pela lei de registros públicos (lei 6.015/73) e tem sua legalidade positivada no artigo 142, capitulo III. Sua devida utilização é assegurada pela lei 8.935/94 em seu capítulo III, art. 41.
+O procedimento de traslado permite ao usuário copiar e reaproveitar peças entre processos distintos dentro do sistema, garantindo a integridade dos autos de origem e a celeridade no trâmite processual.
 
-Na Justiça Eleitoral, a tarefa **Trasladar documentos** permite que documentos já importados para alguns processos possam, a critério e por decisão do usuário, serem aproveitados em outros processos.
+Na Justiça Eleitoral, a tarefa ***Trasladar documentos*** permite que documentos já importados para alguns processos possam, a critério do usuário, ser aproveitados em outros processos.
 
 Exemplos de necessidades a serem contempladas com essa tarefa:
 1. Necessidade de transferir as peças de um processo para outro em razão de erro do peticionante. O Advogado, por exemplo, ingressa com uma petição de um processo noutro em que a petição não tem pertinência.
